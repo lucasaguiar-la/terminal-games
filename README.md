@@ -80,3 +80,9 @@ brew update
 brew install ninvaders pacman4console nsnake greed moon-buggy nudoku
 ```
 <br>
+
+## Recomendações
+
+Quer rodar esses jogos em qualquer lugar? Confira este repositório sobre como adaptar um ambiente Linux no Android: [LinuxAndroid](https://github.com/lucasaguiar-la/LinuxAndroid).
+
+Se você tem um celular antigo parado, também escrevi um artigo explicando por que [seu Android antigo não morreu](https://medium.com/@lucas.aguiar.ads/seu-android-antigo-n%C3%A3o-morreu-voc%C3%AA-s%C3%B3-ainda-n%C3%A3o-instalou-linux-nele-b8ed50dc3ff7).
